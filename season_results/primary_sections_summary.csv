@@ -1,0 +1,5 @@
+method,found,missed_with_single_hit,core_found,gained_vs_tensor,lost_vs_tensor
+ridge_max,37,57,2,2,4
+tensor_mean,39,55,0,0,0
+trained_max,31,49,0,0,8
+trained_mean,43,37,11,11,7
