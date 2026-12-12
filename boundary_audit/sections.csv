@@ -1,0 +1,123 @@
+segment,pair,block,x,y,crop_a,crop_b,group,anchor,pair_fusion,fusion_33,anchor_half,pair_fusion_half,fusion_33_half,best_single_date,best_single_hits,dates_ge_half,dates_high_contrast,max_30m,max_50m,parallel_offset_dates,fusion_status,raster_evidence
+1,0,NE,345113.7694104192,5188682.402930001,Mint,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-05-18,10,21,32,10,10,0,retained,single_date_detection
+2,0,NE,345116.16365314776,5188782.3742639,Mint,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-04-28,10,20,31,10,10,0,retained,single_date_detection
+3,0,NE,345118.5578958763,5188882.345597801,Mint,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-07-27,10,19,32,10,10,1,retained,single_date_detection
+4,0,NE,345120.9521386048,5188982.3169317,Mint,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-07-12,10,20,32,10,10,3,retained,single_date_detection
+8,1,SE,347617.83798528137,5181351.514267016,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.0,False,False,False,2025-09-10,10,24,26,10,10,6,missed_both,single_date_detection
+9,1,SE,347643.06169381744,5181448.015753131,"Bean, Dry",Corn Seed,Different,0.0,0.3,0.1,False,False,False,2025-10-20,10,23,27,10,10,8,missed_both,single_date_detection
+10,2,NW,339908.0236193214,5188088.547026007,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-06-07,10,2,5,10,10,0,missed_both,single_date_detection
+11,2,NW,339938.4118731726,5188183.812573179,"Corn, Field","Corn, Field",Same,0.2,0.1,0.0,False,False,False,2025-05-28,10,2,2,10,10,0,missed_both,single_date_detection
+14,4,SE,349165.55749810603,5182558.642343008,Corn Seed,Wheat,Different,1.0,1.0,1.0,True,True,True,2025-05-30,10,18,26,10,10,2,retained,single_date_detection
+15,4,SE,349234.2815744028,5182486.195299214,Corn Seed,Wheat,Different,1.0,1.0,1.0,True,True,True,2025-05-30,10,18,26,10,10,5,retained,single_date_detection
+16,5,SW,343210.6463087427,5180968.696574824,"Bean, Dry","Bean, Dry",Same,0.0,0.0,0.0,False,False,False,2025-07-17,7,4,4,8,10,0,missed_both,single_date_detection
+17,5,SW,343212.8549561853,5181068.672181232,"Bean, Dry","Bean, Dry",Same,0.0,0.0,0.0,False,False,False,2025-07-17,5,1,1,8,10,0,missed_both,single_date_detection
+18,5,SW,343215.0636036279,5181168.647787639,"Bean, Dry","Bean, Dry",Same,0.0,0.0,0.0,False,False,False,2025-07-07,0,0,4,1,6,0,missed_both,contrast_only
+19,6,SW,343032.33808194584,5182294.427811797,Buckwheat,Buckwheat,Same,0.0,0.0,0.0,False,False,False,2025-10-17,3,0,0,4,6,0,missed_both,neither_test
+20,6,SW,343036.88296961744,5182394.324478389,Buckwheat,Buckwheat,Same,0.0,0.0,0.0,False,False,False,2025-10-17,6,1,0,8,10,0,missed_both,single_date_detection
+21,7,SW,342573.37770009687,5181560.966055127,Corn Seed,Wheat,Different,1.0,1.0,1.0,True,True,True,2025-05-23,10,19,30,10,10,0,retained,single_date_detection
+23,8,NW,342727.21677908814,5191422.226856484,Potato,Potato,Same,0.7,0.6,0.3,True,True,False,2025-06-27,10,16,2,10,10,0,lost,single_date_detection
+24,8,NW,342780.1434003508,5191506.886642534,Potato,Potato,Same,0.0,0.0,0.0,False,False,False,2025-05-28,10,6,12,10,10,0,missed_both,single_date_detection
+25,9,SW,338190.963249931,5184889.212645914,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-05-08,6,1,1,8,10,0,missed_both,single_date_detection
+26,10,NW,338658.22226177825,5188197.0396299455,Alfalfa Hay,Alfalfa Hay,Same,0.0,0.0,0.0,False,False,False,2025-05-23,0,0,3,0,1,0,missed_both,contrast_only
+27,11,NW,338723.6659659767,5187932.260034425,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-06-07,10,1,3,10,10,1,missed_both,single_date_detection
+28,11,NW,338788.7404890125,5187857.581157011,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-10-30,3,0,2,5,8,0,missed_both,contrast_only
+29,12,NE,344670.7608020067,5188406.124566593,Grass Seed,Market Crops,Different,0.2,1.0,0.8,False,True,True,2025-07-09,10,22,28,10,10,4,gained,single_date_detection
+30,12,NE,344747.147762731,5188470.661627506,Grass Seed,Market Crops,Different,0.0,1.0,1.0,False,True,True,2025-06-07,10,26,29,10,10,0,gained,single_date_detection
+31,13,SW,340451.772666687,5180759.744456791,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-07-07,7,2,4,8,10,0,missed_both,single_date_detection
+32,13,SW,340521.78400294244,5180830.603064933,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-07-07,3,0,2,4,9,0,missed_both,contrast_only
+33,14,SE,348537.6995299268,5181245.549325987,Wheat,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-07-27,10,30,31,10,10,0,retained,single_date_detection
+34,14,SE,348539.15032281936,5181640.399300889,Wheat,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-05-23,10,29,32,10,10,0,retained,single_date_detection
+35,14,SE,348590.82628737506,5181725.985996905,Wheat,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-05-23,10,28,32,10,10,0,retained,single_date_detection
+36,15,NE,345814.0677225369,5188070.774150907,"Corn, Field","Corn, Field",Same,1.0,0.4,0.0,True,False,False,2025-04-13,10,19,14,10,10,9,lost,single_date_detection
+37,15,NE,345887.6417829142,5188101.468629396,"Corn, Field","Corn, Field",Same,1.0,0.5,0.5,True,True,True,2025-05-23,10,26,17,10,10,3,retained,single_date_detection
+38,15,NE,345987.5830250772,5188098.041077075,"Corn, Field","Corn, Field",Same,1.0,0.1,1.0,True,False,True,2025-04-13,10,28,29,10,10,0,retained,single_date_detection
+41,17,SW,338571.51218411943,5183711.208671433,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-05-30,3,0,4,7,10,1,missed_both,contrast_only
+42,17,SW,338642.27242504695,5183781.260436447,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-06-27,0,0,1,0,6,0,missed_both,contrast_only
+43,18,SE,347024.94501208485,5183947.652625085,"Bean, Dry","Bean, Dry",Same,0.0,0.0,0.0,False,False,False,2025-05-30,10,1,2,10,10,0,missed_both,single_date_detection
+44,18,SE,347118.3976851217,5183912.89627657,"Bean, Dry","Bean, Dry",Same,0.4,0.4,0.0,False,False,False,2025-05-30,9,1,2,10,10,0,missed_both,single_date_detection
+45,19,NE,346419.13498829363,5189382.381643061,"Corn, Field","Corn, Field",Same,0.9,0.0,0.0,True,False,False,2025-05-18,10,6,6,10,10,0,lost,single_date_detection
+46,19,NE,346479.6327854124,5189302.757422225,"Corn, Field","Corn, Field",Same,0.0,0.2,0.2,False,False,False,2025-04-28,10,8,5,10,10,0,missed_both,single_date_detection
+48,20,NW,338233.8864047626,5191046.610669287,Potato,Potato,Same,0.0,0.0,0.0,False,False,False,2025-07-29,1,0,4,4,6,0,missed_both,contrast_only
+49,21,NE,344792.9551076923,5190781.648093414,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-05-23,10,32,32,10,10,1,retained,single_date_detection
+50,21,NE,344831.12731209304,5190689.283892891,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-05-23,10,33,32,10,10,1,retained,single_date_detection
+51,22,NW,338670.2474372749,5187403.977796116,Buckwheat,Buckwheat,Same,0.0,0.0,0.0,False,False,False,2025-08-31,6,2,1,10,10,0,missed_both,single_date_detection
+52,22,NW,338673.2764710832,5187503.930703096,Buckwheat,Buckwheat,Same,0.0,0.0,0.0,False,False,False,2025-08-31,5,1,7,6,10,0,missed_both,single_date_detection
+53,23,SE,345659.0018100702,5184147.480922889,"Bean, Dry","Bean, Dry",Same,0.2,0.0,0.0,False,False,False,2025-05-30,9,1,1,10,10,0,missed_both,single_date_detection
+54,23,SE,345661.6747716929,5184247.445192887,"Bean, Dry","Bean, Dry",Same,0.0,0.0,0.0,False,False,False,2025-09-07,3,0,1,4,10,1,missed_both,contrast_only
+55,23,SE,345664.34773331566,5184347.409462884,"Bean, Dry","Bean, Dry",Same,0.1,0.0,0.0,False,False,False,2025-09-07,2,0,0,3,6,0,missed_both,neither_test
+56,24,SE,345726.0938222028,5184038.979480426,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.0,False,False,False,2025-09-15,10,17,23,10,10,0,missed_both,single_date_detection
+57,24,SE,345816.5000333575,5183996.239370639,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.0,False,False,False,2025-09-10,10,18,26,10,10,0,missed_both,single_date_detection
+58,24,SE,345906.9062445121,5183953.49926085,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.0,False,False,False,2025-09-10,10,16,26,10,10,0,missed_both,single_date_detection
+59,25,NW,341140.15696254413,5186347.7562484015,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-05-30,4,0,1,7,9,0,missed_both,contrast_only
+60,25,NW,341214.911071475,5186413.081702552,"Corn, Field","Corn, Field",Same,0.1,0.0,0.0,False,False,False,2025-09-27,7,1,0,10,10,0,missed_both,single_date_detection
+61,26,NE,346252.85893702455,5189634.045226244,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-05-18,10,33,33,10,10,0,retained,single_date_detection
+66,29,SE,349159.5766619213,5181155.579027521,Wheat,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-05-28,10,28,33,10,10,0,retained,single_date_detection
+67,30,SE,349425.7276925337,5181156.66316219,Wheat,"Corn, Field",Different,1.0,1.0,1.0,True,True,True,2025-07-17,10,28,33,10,10,0,retained,single_date_detection
+68,31,NW,338722.5309012894,5188776.34062444,Alfalfa Hay,Alfalfa Hay,Same,0.0,0.0,0.0,False,False,False,2025-08-11,0,0,3,0,1,0,missed_both,contrast_only
+69,32,NW,338466.21629498195,5188784.032761562,Alfalfa Hay,Alfalfa Hay,Same,0.0,0.0,0.0,False,False,False,2025-07-12,0,0,2,0,9,0,missed_both,contrast_only
+71,34,NW,340880.564297046,5190175.127876859,"Bean, Dry","Bean, Dry",Same,0.3,0.2,0.2,False,False,False,2025-07-12,5,1,0,6,10,0,missed_both,single_date_detection
+72,34,NW,340937.63640167785,5190093.013475729,"Bean, Dry","Bean, Dry",Same,0.5,0.0,0.0,True,False,False,2025-07-07,5,2,1,9,10,0,lost,single_date_detection
+73,34,NW,340994.7085063098,5190010.899074599,"Bean, Dry","Bean, Dry",Same,0.4,0.0,0.0,False,False,False,2025-07-09,4,0,1,4,8,0,missed_both,contrast_only
+74,34,NW,341051.7806109417,5189928.78467347,"Bean, Dry","Bean, Dry",Same,0.3,0.2,0.0,False,False,False,2025-07-12,8,2,2,9,10,0,missed_both,single_date_detection
+75,34,NW,341108.8527155736,5189846.67027234,"Bean, Dry","Bean, Dry",Same,0.5,0.3,0.0,True,False,False,2025-05-28,8,4,0,10,10,0,lost,single_date_detection
+76,35,SW,341552.8914056627,5184186.388470816,Pumpkin,"Corn, Field",Different,0.0,0.0,0.0,False,False,False,2025-10-20,10,1,28,10,10,1,missed_both,single_date_detection
+77,35,SW,341652.7869039319,5184181.817975706,Pumpkin,"Corn, Field",Different,0.0,0.0,0.0,False,False,False,2025-10-20,10,8,25,10,10,1,missed_both,single_date_detection
+78,35,SW,341752.682402201,5184177.247480596,Pumpkin,"Corn, Field",Different,0.0,0.0,0.0,False,False,False,2025-10-20,10,7,26,10,10,1,missed_both,single_date_detection
+79,35,SW,341852.5779004702,5184172.6769854855,Pumpkin,"Corn, Field",Different,0.0,0.0,0.0,False,False,False,2025-10-20,8,5,21,10,10,1,missed_both,single_date_detection
+80,35,SW,341952.47339873936,5184168.106490376,Pumpkin,"Corn, Field",Different,0.0,0.0,0.0,False,False,False,2025-10-05,10,13,27,10,10,1,missed_both,single_date_detection
+81,36,SE,348832.3734251184,5181839.946681436,"Corn, Field",Wheat,Different,1.0,1.0,1.0,True,True,True,2025-09-20,10,27,29,10,10,0,retained,single_date_detection
+82,36,SE,348932.3166987916,5181837.2354484005,"Corn, Field",Wheat,Different,1.0,1.0,1.0,True,True,True,2025-07-29,10,26,31,10,10,0,retained,single_date_detection
+83,37,SW,341243.9576590917,5183067.785770079,"Bean, Dry",Alfalfa Hay,Different,0.0,0.0,1.0,False,False,True,2025-10-30,10,25,33,10,10,0,gained,single_date_detection
+84,38,SW,341024.72287688847,5183150.826543629,"Bean, Dry","Corn, Field",Different,0.0,0.4,0.0,False,False,False,2025-10-30,10,15,24,10,10,0,missed_both,single_date_detection
+85,38,SW,341069.4936868162,5183240.236704626,"Bean, Dry","Corn, Field",Different,0.0,0.0,0.5,False,False,True,2025-10-30,10,16,25,10,10,1,gained,single_date_detection
+86,39,NW,338666.23241717496,5187219.007079382,Buckwheat,Buckwheat,Same,0.0,0.0,0.0,False,False,False,2025-07-07,0,0,0,1,5,0,missed_both,neither_test
+87,39,NW,338766.0575364114,5187213.095601612,Buckwheat,Buckwheat,Same,0.0,0.0,0.0,False,False,False,2025-05-18,1,0,1,4,7,0,missed_both,contrast_only
+92,40,NW,342155.3294806192,5191878.052112591,Onion,"Corn, Field",Different,0.7,1.0,1.0,True,True,True,2025-05-08,10,29,32,10,10,0,retained,single_date_detection
+93,41,NE,345416.38542193384,5189114.0304173,Grass Hay,Mint,Different,1.0,1.0,1.0,True,True,True,2025-05-18,10,26,27,10,10,13,retained,single_date_detection
+94,42,SW,341599.0108711791,5181443.068069196,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-09-10,0,0,0,0,2,0,missed_both,neither_test
+95,42,SW,341602.14973064745,5181543.018794863,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-04-23,0,0,2,0,0,0,missed_both,contrast_only
+96,42,SW,341605.2885901158,5181642.969520529,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-04-23,0,0,0,0,2,0,missed_both,neither_test
+97,42,SW,341608.4274495841,5181742.920246195,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-10-20,8,4,1,10,10,0,missed_both,single_date_detection
+98,42,SW,341611.56630905246,5181842.870971861,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-08-11,0,0,1,0,2,0,missed_both,contrast_only
+99,42,SW,341614.7051685208,5181942.821697528,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-08-11,0,0,1,0,0,0,missed_both,contrast_only
+100,42,SW,341617.84402798914,5182042.772423194,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-08-11,0,0,1,0,1,0,missed_both,contrast_only
+103,43,SE,344856.08206038526,5181513.851991465,"Bean, Dry",Corn Seed,Different,0.0,1.0,1.0,False,True,True,2025-04-28,10,22,10,10,10,1,gained,single_date_detection
+104,43,SE,344861.32908297377,5181613.714240359,"Bean, Dry",Corn Seed,Different,0.0,0.2,0.2,False,False,False,2025-04-28,7,4,7,10,10,21,missed_both,single_date_detection
+105,43,SE,344866.5761055622,5181713.576489252,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.0,False,False,False,2025-04-28,9,5,1,10,10,18,missed_both,single_date_detection
+106,43,SE,344871.82312815066,5181813.438738145,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.0,False,False,False,2025-06-07,10,2,4,10,10,23,missed_both,single_date_detection
+107,43,SE,344877.0701507391,5181913.300987038,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.0,False,False,False,2025-06-07,10,2,12,10,10,25,missed_both,single_date_detection
+108,44,SW,340812.6721891452,5183114.472037013,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-04-28,4,0,12,6,9,0,missed_both,contrast_only
+109,45,NW,338635.36214536725,5188669.881440175,Alfalfa Hay,Alfalfa Hay,Same,0.0,0.0,0.0,False,False,False,2025-05-23,10,1,5,10,10,0,missed_both,single_date_detection
+110,45,NW,338690.83540514694,5188586.721716734,Alfalfa Hay,Alfalfa Hay,Same,0.0,0.0,0.0,False,False,False,2025-05-23,6,1,2,7,10,0,missed_both,single_date_detection
+111,45,NW,338711.1156874327,5188489.596531484,Alfalfa Hay,Alfalfa Hay,Same,0.0,0.0,0.0,False,False,False,2025-05-23,0,0,8,0,0,0,missed_both,contrast_only
+112,46,NE,344357.2228035856,5189332.844583524,Pumpkin,"Corn, Field",Different,0.0,1.0,1.0,False,True,True,2025-06-27,10,23,27,10,10,0,gained,single_date_detection
+113,47,NE,344218.6746864516,5189802.475552242,Pumpkin,Triticale Hay,Different,1.0,0.9,1.0,True,True,True,2025-05-23,10,22,30,10,10,12,retained,single_date_detection
+114,48,SW,340916.40177725087,5181508.687924995,Corn Seed,Wheat,Different,1.0,1.0,1.0,True,True,True,2025-06-07,10,23,30,10,10,0,retained,single_date_detection
+115,48,SW,341004.19080117584,5181556.1028031865,Corn Seed,Wheat,Different,1.0,1.0,1.0,True,True,True,2025-06-22,10,22,30,10,10,0,retained,single_date_detection
+116,49,SW,339538.8177022065,5180126.899588746,"Corn, Field","Corn, Field",Same,0.0,0.0,0.2,False,False,False,2025-05-30,10,1,3,10,10,0,missed_both,single_date_detection
+117,49,SW,339576.1433680333,5180219.537865971,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-05-30,3,0,4,3,5,0,missed_both,contrast_only
+118,49,SW,339613.7117086223,5180312.203450761,"Corn, Field","Corn, Field",Same,0.0,0.0,0.0,False,False,False,2025-05-08,6,1,5,7,10,0,missed_both,single_date_detection
+119,50,NW,341472.156459052,5188141.124257663,Potato,Potato,Same,0.1,0.1,0.1,False,False,False,2025-05-28,10,2,1,10,10,0,missed_both,single_date_detection
+120,50,NW,341558.4116204375,5188191.721166011,Potato,Potato,Same,0.0,0.0,0.0,False,False,False,2025-05-28,10,2,2,10,10,0,missed_both,single_date_detection
+121,50,NW,341644.6667818231,5188242.318074359,Potato,Potato,Same,0.0,0.0,0.0,False,False,False,2025-05-28,10,5,11,10,10,0,missed_both,single_date_detection
+122,50,NW,341730.9219432086,5188292.914982706,Potato,Potato,Same,0.6,0.0,0.0,True,False,False,2025-05-28,10,16,3,10,10,0,lost,single_date_detection
+123,50,NW,341810.02143494354,5188353.712052757,Potato,Potato,Same,0.1,0.0,0.0,False,False,False,2025-09-05,10,4,0,10,10,0,missed_both,single_date_detection
+127,51,SE,345383.93328673847,5184060.251883792,"Bean, Dry",Corn Seed,Different,0.0,0.0,0.1,False,False,False,2025-10-20,10,11,7,10,10,8,missed_both,single_date_detection
+128,51,SE,345483.8461739023,5184064.425009551,"Bean, Dry",Corn Seed,Different,0.3,0.4,0.0,False,False,False,2025-10-20,10,13,19,10,10,7,missed_both,single_date_detection
+129,51,SE,345583.759061066,5184068.598135309,"Bean, Dry",Corn Seed,Different,1.0,1.0,0.0,True,True,False,2025-09-15,10,19,26,10,10,1,lost,single_date_detection
+130,52,NE,347451.5923795889,5186733.401826224,Onion,Sudangrass,Different,1.0,1.0,1.0,True,True,True,2025-05-28,10,22,27,10,10,0,retained,single_date_detection
+142,55,SW,341201.3335626371,5181919.4785648845,Wheat,Wheat,Same,0.1,0.1,0.1,False,False,False,2025-10-17,2,0,0,3,7,0,missed_both,neither_test
+143,55,SW,341246.4482375395,5182007.974525269,Wheat,Wheat,Same,0.0,0.0,0.0,False,False,False,2025-10-20,6,6,0,8,10,0,missed_both,single_date_detection
+144,55,SW,341316.1408963038,5182079.688772908,Wheat,Wheat,Same,0.1,0.1,0.1,False,False,False,2025-10-30,6,2,1,6,10,0,missed_both,single_date_detection
+145,56,NE,345240.6994189053,5188784.896826749,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-07-27,10,20,23,10,10,0,retained,single_date_detection
+146,56,NE,345244.85672155384,5188884.810373551,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-07-27,10,20,23,10,10,1,retained,single_date_detection
+147,56,NE,345249.0140242024,5188984.723920354,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-05-23,10,18,29,10,10,3,retained,single_date_detection
+148,56,NE,345253.171326851,5189084.637467156,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-07-29,10,20,25,10,10,1,retained,single_date_detection
+149,56,NE,345257.32862949953,5189184.551013959,"Corn, Field",Mint,Different,1.0,1.0,1.0,True,True,True,2025-07-27,10,20,30,10,10,0,retained,single_date_detection
+150,57,SW,342280.65881416993,5181417.571170285,Wheat,"Bean, Dry",Different,1.0,1.0,1.0,True,True,True,2025-06-07,10,17,31,10,10,0,retained,single_date_detection
+151,57,SW,342283.2863937097,5181517.536643454,Wheat,"Bean, Dry",Different,1.0,1.0,1.0,True,True,True,2025-05-08,10,17,25,10,10,0,retained,single_date_detection
+152,57,SW,342285.91397324955,5181617.502116622,Wheat,"Bean, Dry",Different,1.0,1.0,1.0,True,True,True,2025-06-07,10,17,32,10,10,0,retained,single_date_detection
+153,58,SW,340906.69497732486,5185391.784404042,Onion,Onion,Same,0.0,0.0,0.0,False,False,False,2025-04-18,4,0,16,5,7,0,missed_both,contrast_only
+154,59,SE,345649.6521930165,5183797.803376432,Corn Seed,Corn Seed,Same,0.0,0.0,0.0,False,False,False,2025-04-18,2,0,5,6,10,2,missed_both,contrast_only
+155,59,SE,345652.3249830693,5183897.767651017,Corn Seed,Corn Seed,Same,0.0,0.0,0.0,False,False,False,2025-04-18,6,1,0,9,10,2,missed_both,single_date_detection
+156,59,SE,345654.9977731222,5183997.731925602,Corn Seed,Corn Seed,Same,0.0,0.0,0.0,False,False,False,2025-10-05,10,2,4,10,10,0,missed_both,single_date_detection
