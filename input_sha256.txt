@@ -1,0 +1,4 @@
+# SHA-256 of the original inputs. Archive not included.
+e08b87c56b01d77570af12a1537cb37a8375cdabb3e9227c644149e25e0a08e3  upload/Adams_S2_2025_P1.tif
+cc687aceb55a55aace39f0392f96b6e5193c70b24cee26c86ecede0f907ee203  upload/Adams_S2_2025_P2.tif
+2e82d00a0cb654d40577b94701bcb40113377daeb168f31863060623f005f2a9  upload/2025WSDACropDistribution-gdb.zip
